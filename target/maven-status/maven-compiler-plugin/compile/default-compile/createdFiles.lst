@@ -1,0 +1,11 @@
+com\example\bangnc\dto\FileDataDTO.class
+com\example\bangnc\filter\IPFilter.class
+com\example\bangnc\repository\DeletedFileRepository.class
+com\example\bangnc\repository\FileDataRepository.class
+com\example\bangnc\config\WebConfig.class
+com\example\bangnc\service\impl\FileDataServiceImpl.class
+com\example\bangnc\controller\FileImageController.class
+com\example\bangnc\service\IFileDataService.class
+com\example\bangnc\model\DeletedFile.class
+com\example\bangnc\SaveFileApplication.class
+com\example\bangnc\model\FileData.class
